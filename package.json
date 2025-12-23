@@ -1,0 +1,18 @@
+{
+  "name": "landingpage-reveal-vanilla-demo",
+  "version": "1.0.0",
+  "description": "Vanilla HTML/CSS/JS template using @launchwithmario/landingpage-reveal-kit",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
+

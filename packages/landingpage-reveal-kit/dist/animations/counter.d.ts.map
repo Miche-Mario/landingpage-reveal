@@ -1,0 +1,1 @@
+{"version":3,"file":"counter.d.ts","sourceRoot":"","sources":["../../src/animations/counter.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,oBAAoB,EAAE,uBAAuB,EAAE,WAAW,EAAE,MAAM,UAAU,CAAC;AAI3F;;GAEG;AACH,wBAAgB,mBAAmB,CACjC,cAAc,EAAE,WAAW,EAC3B,OAAO,CAAC,EAAE,oBAAoB,GAC7B,IAAI,CA8BN;AAED;;GAEG;AACH,wBAAgB,cAAc,CAC5B,cAAc,EAAE,WAAW,EAC3B,OAAO,CAAC,EAAE,uBAAuB,GAChC,WAAW,CAkCb"}

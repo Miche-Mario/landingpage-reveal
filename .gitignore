@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+
+# Lock files (Vercel will generate its own)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Keep local packages (MUST be committed)
+!packages/
+packages/*/node_modules/
+# But include packages/*/dist/ (needed for Vercel)
+!packages/*/dist/
